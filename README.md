@@ -8,6 +8,8 @@ An entry for the make.fun bounty â€œOne Line From Your Suitcase After the Tripâ€
 python3 main.py
 ```
 
+The program creates `/output` if needed, writes the entry to `/output/entry.txt`, and prints the same line to standard output.
+
 ## Output
 
 ```text
